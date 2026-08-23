@@ -1,0 +1,10 @@
+Keep this file and signing.keystore in a safe place. You'll need these files if you want to upload future versions of your PWA to the Google Play Store.
+
+Key store file: signing.keystore
+Key store password: PztRWrQ9w3RN
+Key alias: my-key-alias
+Key password: PztRWrQ9w3RN
+Signer's full name: Jibon Tailor Admin
+Signer's organization: Jibon Tailor
+Signer's organizational unit: Engineering
+Signer's country code: US
